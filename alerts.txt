@@ -1,0 +1,4 @@
+A1,Cardiac Arrest,102,CRITICAL,ESCALATED,26-Jul-2026 17:58:40,mahnoor,,,,,
+A2,Equipment Failure,103,MEDIUM,PENDING,26-Jul-2026 17:59:01,mahnoor,,,,,ahad
+A3,Medical Emergency,104,CRITICAL,RESOLVED,26-Jul-2026 17:59:14,mahnoor,,,ahad,26-Jul-2026 18:10:19,
+A4,Cardiac Arrest,104,CRITICAL,RESOLVED,29-Jul-2026 15:42:57,zainab,fahad,29-Jul-2026 15:43:52,fahad,29-Jul-2026 15:43:59,

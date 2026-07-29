@@ -1,0 +1,8 @@
+zainab,zainab,123,Receptionist
+mahnoor,mahnoor,123,Doctor
+faris,faris,123,Security
+ahad,ahad,123,Nurse
+eman,eman,123,Nurse
+laraib,laraib,123,Nurse
+zobia,zobia,123,Doctor
+fahad,fahad,123,Doctor
