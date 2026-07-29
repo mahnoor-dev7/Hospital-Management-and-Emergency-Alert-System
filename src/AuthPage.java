@@ -15,7 +15,7 @@ public class AuthPage extends JFrame {
         setTitle("Hospital Management and Emergency Alert System");
         setSize(1300, 750);
         setMinimumSize(new Dimension(1050, 620));
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); // Temporary comment
         setLocationRelativeTo(null);
 
         JPanel root = new JPanel(new BorderLayout());
